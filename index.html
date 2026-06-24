@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="assets/img/favicon.ico">
+		<title>Home Page</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1782288953399"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1782288953399">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<img src="./assets/img/logo.svg" alt="Logo" class="header__logo">
+					<div class="header__menu menu">
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#home" class="menu__link menu__link--active">Home</a>
+								</li>
+								<li class="menu__item">
+									<a href="#models" class="menu__link">Models</a>
+								</li>
+								<li class="menu__item">
+									<a href="#download" class="menu__link">Download</a>
+								</li>
+								<li class="menu__item">
+									<a href="#video" class="menu__link">Video</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+					<a href="#" data-fls-dynamic=".menu__body" data-fls-button="" class="header__button button button--default">Order now</a>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-index="" class="page page--index">
+					<!-- Hero -->
+					<section id="home" class="page__hero hero">
+						<div class="hero__container">
+							<div class="hero__content">
+								<div data-fls-blockhead="" class="hero__blockhead blockhead">
+									<h1 class="blockhead__title">
+										The Future of
+										<br>
+										Urban Mobility
+									</h1>
+									<div class="blockhead__text">
+										<p>
+											Experience the ride of your life with Cowboy’s sleek, smart, and
+											<br>
+											powerful electric bikes designed
+              for
+              urban adventurers.
+										</p>
+									</div>
+									<div class="blockhead__buttons">
+										<a href="#" data-fls-button="" class="button button--primary">Explore models</a>
+										<a href="#" data-fls-button="" class="button button--secondary">Start your ride</a>
+									</div>
+								</div>
+							</div>
+							<figure class="hero__picture">
+								<picture>
+									<source media="(max-width: 600px)" srcset="./assets/img/hero/image-600.webp" type="image/webp">
+									<source media="(max-width: 1200px)" srcset="./assets/img/hero/image-1200.webp" type="image/webp">
+									<img alt="" class="hero__image" src="./assets/img/hero/image.webp">
+								</picture>
+							</figure>
+						</div>
+					</section>
+					<!-- Models -->
+					<div id="models" class="page__models models">
+						<article class="models__item item-models">
+							<div data-fls-blockhead="" class="item-models__blockhead blockhead blockhead--mb24">
+								<h2 class="blockhead__title blockhead__title--fz64 blockhead__title--white">Classic</h2>
+								<div class="blockhead__text blockhead__text--fz36 blockhead__text--white">
+									<p>
+										Meet the Classic and you've found one agile ride with an incredibly swift side. Gain serious power on
+            an electric bike that's built around you.
+									</p>
+								</div>
+								<a href="#" data-fls-button="" class="blockhead__button button button--secondary">Start Your Ride</a>
+							</div>
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/models/image-01-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/models/image-01-1200.webp" type="image/webp">
+								<img alt="Classic Image" class="item-models__image" src="./assets/img/models/image-01.webp">
+							</picture>
+						</article>
+						<article class="models__item item-models">
+							<div data-fls-blockhead="" class="item-models__blockhead blockhead blockhead--mb24">
+								<h2 class="blockhead__title blockhead__title--fz64 blockhead__title--white">Cruiser</h2>
+								<div class="blockhead__text blockhead__text--fz36 blockhead__text--white">
+									<p>
+										Meet the Cruiser for an elevated take on the classic Cowboy. A higher vantage gives you a comfortable
+            advantage with an electric bike that's built around you.
+									</p>
+								</div>
+								<a href="#" data-fls-button="" class="blockhead__button button button--secondary">Start Your Ride</a>
+							</div>
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/models/image-02-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/models/image-02-1200.webp" type="image/webp">
+								<img alt="Cruiser Image" class="item-models__image" src="./assets/img/models/image-02.webp">
+							</picture>
+						</article>
+					</div>
+					<!-- Download -->
+					<section id="download" class="page__download download">
+						<div class="download__container">
+							<div data-fls-blockhead="" class="download__blockhead blockhead blockhead--mb24">
+								<h4 class="blockhead__title blockhead__title--fz96">
+									Your Ride, Your Way—
+									<br>
+									Powered by the Cowboy App
+								</h4>
+								<div class="blockhead__text">
+									<p>
+										Unlock the full potential of your Cruiser & Classic bike with
+										<br>
+										seamless app integration.
+									</p>
+								</div>
+								<div class="blockhead__buttons">
+									<a href="#" data-fls-button="" class="button button--primary">Download App</a>
+								</div>
+							</div>
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/download/image-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/download/image-1200.webp" type="image/webp">
+								<img alt="Image Download" class="download__image" src="./assets/img/download/image.webp">
+							</picture>
+						</div>
+					</section>
+					<!-- Video -->
+					<div id="video" class="page__video video">
+						<iframe class="video__item" src="https://www.youtube.com/embed/nMNcRgKyxsg?si=70Um-r3ERGRxovZn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+					</div>
+				</div>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<img src="./assets/img/logo.svg" alt="Footer Logo" class="footer__logo">
+					<a data-fls-scrollto=".page" href="#" class="footer__button">Up</a>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
